@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Veux-tu m'épouser ?</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+
+    #non {
+      position: absolute;
+    }
+
+    #reponse {
+      margin-top: 50px;
+      font-size: 2em;
+      color: #e91e63;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>Le zizi de Toavintsoa appartient aussi à Finaritra ? 😍</h1>
+  <button onclick="afficherReponse()">Oui</button>
+  <button id="non">Non</button>
+
+  <div id="reponse">💖 Oui, elle appartient aussi à Finaritra, et à elle seule ! 💖</div>
+
+  <script>
+    // Bouton "Non" qui fuit
+    const nonBtn = document.getElementById('non');
+    nonBtn.addEventListener('mouseover', () => {
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 50);
+      nonBtn.style.left = x + 'px';
+      nonBtn.style.top = y + 'px';
+    });
+
+    // Afficher la réponse sur place
+    function afficherReponse() {
+      document.getElementById('reponse').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
